@@ -1,0 +1,11 @@
+*.csproj
+UserSettings/Search.settings
+/UserSettings
+/obj
+/Library/UIElements
+/Library
+/Logs
+/ProjectSettings
+/Packages
+/.vs
+/Temp
